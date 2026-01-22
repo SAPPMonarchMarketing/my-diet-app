@@ -2,7 +2,7 @@
     "name": "My Diet Tracker",
     "short_name": "My Diet",
     "description": "Track your daily meals and diet progress",
-    "start_url": "/",
+    "start_url": "./",
     "display": "standalone",
     "background_color": "#f5f5f5",
     "theme_color": "#4CAF50",
