@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#4CAF50">
+    <meta name="description" content="My Diet Tracker - Track your daily meals">
+    <title>My Diet</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>My Diet</h1>
+        <p class="date" id="currentDate"></p>
+    </header>
+
+    <main>
+        <nav class="day-nav">
+            <button id="prevDay" class="nav-btn">&larr;</button>
+            <span id="dayName">Monday</span>
+            <button id="nextDay" class="nav-btn">&rarr;</button>
+        </nav>
+
+        <section class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+            <span class="progress-text" id="progressText">0/0 completed</span>
+        </section>
+
+        <section id="mealList" class="meal-list">
+            <!-- Meals will be inserted here by JavaScript -->
+        </section>
+
+        <button id="resetDay" class="reset-btn">Reset Today</button>
+    </main>
+
+    <nav class="bottom-nav">
+        <button class="nav-item active" data-view="today">Today</button>
+        <button class="nav-item" data-view="week">Week</button>
+        <button class="nav-item" data-view="edit">Edit Plan</button>
+    </nav>
+
+    <!-- Week View Modal -->
+    <div id="weekView" class="modal hidden">
+        <div class="modal-content">
+            <h2>Weekly Overview</h2>
+            <div id="weekStats" class="week-stats"></div>
+            <button class="close-btn" data-close="weekView">Close</button>
+        </div>
+    </div>
+
+    <!-- Edit Plan Modal -->
+    <div id="editView" class="modal hidden">
+        <div class="modal-content">
+            <h2>Edit Meal Plan</h2>
+            <p class="edit-hint">Edit your meals below (one per line)</p>
+            <div id="editForms"></div>
+            <div class="edit-actions">
+                <button id="savePlan" class="save-btn">Save Plan</button>
+                <button class="close-btn" data-close="editView">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
